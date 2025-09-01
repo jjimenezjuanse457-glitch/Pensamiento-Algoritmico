@@ -1,39 +1,3 @@
-# Pensamiento-Algoritmico
-Trabajo con compañeros de la universidad sergio Arboleda
-
-# taller 
- README.md
-## integrante
-- *Steban Felipe Morera Busaquillo* 
--  *Juan Sebastián Jiménez Giraldo*
--  *David Sebastian Prieto*
-## Información del curso y fecha
--  curso: *pensamiento algoritmito*
-- fecha:*01/09/2025* 
-## guías de compilación 
-- windows: [https://www.youtube.com/watch?v=GEZLjRSY_m8&ab_channel=CharlyCimino](url)
-- linux: [https://youtu.be/MpMhTb0-hDM?si=mjO8Oa_rl9dHi2dN](url)
-- macOS: [https://www.youtube.com/watch?v=H1y0WsY3YKs&ab_channel=Dizzyre](url)
-### estructura del repositorio 
-taller/
-├── README.md
-├── docs/
-│ ├── punto1_calculadora.pdf
-│ ├── punto2_validacion_fecha.pdf
-│ ├── punto3_sistema_descuentos.pdf
-│ ├── punto4_cajero_automatico.pdf
-│ ├── punto5_horoscopo.pdf
-│ └── punto6_validacion_hora.pdf
-└── src/
-├── calculadora.cpp
-
-├── validacion_fecha.cpp
-├── sistema_descuentos.cpp
-├── cajero_automatico.cpp
-├── horoscopo.cpp
-└── validacion_hora.cpp
-
-
 ### instrucciones de ejecución 
 Para compilar y ejecutar los programas, es necesario tener instalado un compilador de C++ (como g++). A continuación se presentan los comandos para compilar y ejecutar desde terminal en diferentes sistemas operativos:
 
